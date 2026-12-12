@@ -1,0 +1,15 @@
+﻿{
+  "profiles": {
+    "MiniHttpServer": {
+      "commandName": "Project",
+      "environmentVariables": {
+        "SMTP_HOST": "smtp.mail.ru",
+        "SMTP_PORT": "587",
+        "SMTP_FROM": "vip.koroleva2007@mail.ru",
+        "SMTP_PASSWORD": "xR3S3AycICcbOehtqXKX",
+        "SMTP_TO": "vip.koroleva2007@mail.ru",
+        "SMTP_USER": "vip.koroleva2007@mail.ru"
+      }
+    }
+  }
+}
